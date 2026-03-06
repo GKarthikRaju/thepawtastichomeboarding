@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HappyPaws</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f9f9f9;
+}
+
+header{
+background:#ff914d;
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:40px;
+}
+
+section{
+padding:60px 10%;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.service{
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contact{
+background:#333;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+button{
+background:#ff914d;
+border:none;
+padding:10px 20px;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Find Your Perfect Pet Companion</h1>
+<p>Welcome to HappyPaws – your one-stop destination for adorable pets, quality products, and loving services.</p>
+<button>Adopt Now</button>
+</header>
+
+<section>
+<h2>About Us</h2>
+
+<p>
+At HappyPaws, pets aren’t just animals — they’re family.  
+Founded with a deep love for animals and a mission to provide exceptional care, we offer grooming, wellness checkups, toys, and services for pets.
+</p>
+
+</section>
+
+<section>
+<h2>Find Your New Best Friend</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601758174114-e711c0cbaa69">
+<h3>Siberian Husky</h3>
+<p>Age: 3 months</p>
+<p>₹45000</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6">
+<h3>Persian Cat</h3>
+<p>Age: 5 months</p>
+<p>₹32000</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1583511655826-05700442b31b">
+<h3>Holland Lop Rabbit</h3>
+<p>Age: 2 months</p>
+<p>₹12000</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3">
+<h3>Parakeet</h3>
+<p>Age: 7 weeks</p>
+<p>₹4500</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+</section>
+
+<section>
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="service">
+<h3>Spa & Grooming</h3>
+<p>Professional baths, trims, and nail care.</p>
+</div>
+
+<div class="service">
+<h3>Veterinary Care</h3>
+<p>Routine checkups and vaccinations.</p>
+</div>
+
+<div class="service">
+<h3>Obedience Training</h3>
+<p>Positive reinforcement training classes.</p>
+</div>
+
+<div class="service">
+<h3>Boarding Suites</h3>
+<p>Climate controlled rooms with 24/7 monitoring.</p>
+</div>
+
+<div class="service">
+<h3>Adoption Assistance</h3>
+<p>Helping rescued pets find loving homes.</p>
+</div>
+
+<div class="service">
+<h3>Pet Supplies Store</h3>
+<p>Toys, food and accessories for pets.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<p>Email: xyz@happypaws.com</p>
+<p>Phone: +91 12345 67890</p>
+<p>Address: 123 Pet Street, Coimbatore, India</p>
+
+</section>
+
+</body>
+</html>
